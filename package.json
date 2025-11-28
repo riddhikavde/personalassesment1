@@ -1,6 +1,5 @@
 {
   "name": "personalassesment",
-  "homepage":"https://riddhikavde.github.io/PersonalAssesment",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
